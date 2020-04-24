@@ -1,0 +1,1 @@
+Just a place to write down misc info and code snippets I may need later.
